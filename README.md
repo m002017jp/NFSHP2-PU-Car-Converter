@@ -20,7 +20,7 @@ Drive the cars of **Need for Speed: Porsche Unleashed** (PU; PC, 2000; *Porsche 
 - Every car comes with its own body, paint colors, driving data, dashboard, name, logotype, and 0-60 / top speed / power figures.
 - **Convert as many as you like at once.** Tick the cars you want, or all of them. Several are converted at the same time, you can stop at any point, and a car that fails does not stop the others.
 - **Two ways to put a car in:**
-  - **Add as new cars**: the cars join the car list, and **no original car is lost**. This needs the **NFSHP2 Added Cars Mod**.
+  - **Add as new cars**: the cars join the car list, and **no original car is lost**. This needs the [**NFSHP2 Added Cars Mod**](https://github.com/m002017jp/NFSHP2-AddedCars-Mod).
   - **Replace cars**: a car **takes the place of one of 24 original cars**, with no mod at all. You can put the original back at any time.
 
 ## Requirements
@@ -74,11 +74,11 @@ Outside the game folder it writes one small file, `%LOCALAPPDATA%\PUCarConverter
 ## Good to know
 
 - **There may still be unknown bugs.** This is a pre-1.0 version, and 93 cars are a lot of cars. If you run into something, please [report it](../../issues).
-- **Sound:** all converted cars use the engine sound and the horn of Hot Pursuit 2's 911 Turbo for now.
+- **Sound:** with the Added Cars mod every car has its own engine sound and horn, as the player's car and as a rival; without it, those of Hot Pursuit 2's 911 Turbo. The window plays both, with a volume slider below the picture of the car.
 - **Description** in Car Select shows the car's name and figures. Converted cars have no spoken description.
 - Porsche Unleashed has no 0-60 times. The program works them out from the engine, the gears and the weight.
-- **Replace cars:** the maker's badge above the car and the car's class stay those of the original car. *Fill in for me* picks cars of the same class. The replaced car is gone from every mode until you put it back.
-- **Add as new cars** needs the Added Cars Mod for as long as the cars are in. Take the cars out *before* you remove the mod, or the game may not start.
+- **Replace cars:** the car's class stays that of the original car. So does the maker's badge above the car, unless NFSHP2 Added Cars Mod is installed. *Fill in for me* picks cars of the same class. The replaced car is gone from every mode until you put it back.
+- **Add as new cars** needs the Added Cars Mod for as long as the cars are in. Take the cars out *before* you remove the mod, or the game crashes at the start of a race.
 - **Multiplayer** has not been looked at yet. Please put the original cars back before you play online.
 - Mods and tools that change the same files can overwrite each other's changes.
 
@@ -120,7 +120,7 @@ Third-party software in the program: Python, NumPy, Pillow, Tcl/Tk and the PyIns
 - どの車にも、専用のボディ・ボディカラー・走行データ・メーター・車名・ロゴ・0-60 / 最高速度 / 馬力の数値が付きます。
 - **何台でもまとめて変換できます。** 変換したい車にチェックを入れるか、すべて選ぶだけです。数台ずつ同時に変換し、途中で止めることもでき、1 台失敗しても残りは続きます。
 - **入れ方は 2 通り：**
-  - **新しい車として追加**：車種リストに加わり、**元の車はなくなりません**。**NFSHP2 Added Cars Mod** が必要です。
+  - **新しい車として追加**：車種リストに加わり、**元の車はなくなりません**。[**NFSHP2 Added Cars Mod**](https://github.com/m002017jp/NFSHP2-AddedCars-Mod) が必要です。
   - **既存の車と入れ替え**：**元の 24 台のうち選んだ車と入れ替わります**。MOD は不要で、元の車にはいつでも戻せます。
 
 **必要なもの**
@@ -170,11 +170,11 @@ Third-party software in the program: Python, NumPy, Pillow, Tcl/Tk and the PyIns
 
 **知っておくこと**
 - **まだ見つかっていない不具合があるかもしれません。** 1.0 より前の版で、車は 93 台あります。おかしな所があれば [Issues](../../issues) で教えてください。
-- **音：** 今のところ、変換した車はすべて Hot Pursuit 2 の 911 Turbo のエンジン音とホーンを使います。
+- **音：** Added Cars MOD があれば、エンジン音とホーンは車ごとの音になります（自分の車でもライバルの車でも）。ない場合は Hot Pursuit 2 の 911 Turbo の音です。どちらもウィンドウで試聴でき、音量は車の画像の下のスライダーで調節します。
 - Car Select の **Description** には車名と数値が流れます。変換した車に紹介音声はありません。
 - Porsche Unleashed には 0-60 のデータがないため、エンジン・ギア・車重から計算しています。
-- **入れ替え：** 車の上のエンブレムとクラスは元の車のままです。「自動で割り当て」は同じクラスの車を選びます。入れ替えた元の車は、戻すまでどのモードにも出ません。
-- **追加：** 追加した車がある間は Added Cars Mod が必要です。MOD を外す**前に**車を取り除いてください。そうしないとゲームが起動しないことがあります。
+- **入れ替え：** クラスは元の車のままです。車の上のエンブレムも、NFSHP2 Added Cars Mod がなければ元のままです。「自動で割り当て」は同じクラスの車を選びます。入れ替えた元の車は、戻すまでどのモードにも出ません。
+- **追加：** 追加した車がある間は Added Cars Mod が必要です。MOD を外す**前に**車を取り除いてください。そうしないとレースの開始時にゲームが落ちます。
 - **マルチプレイヤー**での動作はまだ確認していません。オンラインで遊ぶ前に元の車へ戻してください。
 - 同じファイルを変更する MOD やツールとは、お互いの変更を上書きすることがあります。
 
@@ -211,7 +211,7 @@ Third-party software in the program: Python, NumPy, Pillow, Tcl/Tk and the PyIns
 - 每台車都有自己的車身、車色、駕駛數據、儀表板、名稱、標準字，以及 0-60、極速和馬力數字。
 - **一次要轉幾台都可以。** 勾選想要的車，或直接全選。工具會同時轉換好幾台，隨時可以停止，一台失敗也不影響其他台。
 - **兩種放法：**
-  - **新增為新車**：車輛加入清單，**原有的車一台都不會少**。需要 **NFSHP2 Added Cars Mod**。
+  - **新增為新車**：車輛加入清單，**原有的車一台都不會少**。需要 [**NFSHP2 Added Cars Mod**](https://github.com/m002017jp/NFSHP2-AddedCars-Mod)。
   - **取代原有車輛**：**取代原有 24 台中你選的那一台**，完全不需要 mod，隨時可以還原。
 
 **需求**
@@ -261,11 +261,11 @@ Third-party software in the program: Python, NumPy, Pillow, Tcl/Tk and the PyIns
 
 **其他說明**
 - **可能還有沒發現的 bug。** 這是 1.0 之前的版本，車輛又有 93 台之多。遇到問題請到 [Issues](../../issues) 回報。
-- **聲音：** 目前所有轉換的車都使用 Hot Pursuit 2 的 911 Turbo 引擎聲與喇叭。
+- **聲音：** 裝了 Added Cars 模組時，每台車有自己的引擎聲與喇叭聲，不論是玩家的車還是對手的車；沒裝則使用 Hot Pursuit 2 的 911 Turbo 的聲音。兩種聲音都可以在視窗裡試聽，音量用車輛圖片下方的滑桿調整。
 - Car Select 的 **Description** 會顯示車名與數字，轉換的車沒有介紹語音。
 - Porsche Unleashed 沒有 0-60 的資料，工具會用引擎、檔位和車重算出來。
-- **取代：** 車輛上方的廠徽與等級維持原車的。「自動分配」會挑同等級的車。被取代的車在還原之前，任何模式都不會出現。
-- **新增：** 只要新增的車還在，就需要 Added Cars Mod。請**先**移除車輛再移除 mod，否則遊戲可能無法啟動。
+- **取代：** 等級維持原車的。車輛上方的廠徽也是，除非裝了 NFSHP2 Added Cars Mod。「自動分配」會挑同等級的車。被取代的車在還原之前，任何模式都不會出現。
+- **新增：** 只要新增的車還在，就需要 Added Cars Mod。請**先**移除車輛再移除 mod，否則比賽一開始遊戲就會當掉。
 - **多人連線**還沒有確認過。連線遊玩前請先還原原有的車。
 - 會修改同樣檔案的 mod 或工具，可能會互相覆蓋。
 
